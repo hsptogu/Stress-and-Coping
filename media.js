@@ -86,7 +86,29 @@ window.CONFERENCE_MEDIA = {
         "src": "media/photos/10/conference-day1-30.jpg"
       }
     ],
-    "videos": []
+    "videos": [
+      {
+        "type": "embed",
+        "title": "Куфтяк Елена Владимировна",
+        "description": "Стресс и диадический копинг",
+        "src": "https://rutube.ru/play/embed/65f47da09d7370ed46b44b4af48a24bd/?p=6H230-b5ZXHGaLiulugZFQ",
+        "link": "https://rutube.ru/video/private/65f47da09d7370ed46b44b4af48a24bd/?p=6H230-b5ZXHGaLiulugZFQ"
+      },
+      {
+        "type": "embed",
+        "title": "Бахронова Комила Ядгоровна",
+        "description": "Копинг-ресурсы студентов в условиях современных социальных вызовов: социально-психологический анализ",
+        "src": "https://rutube.ru/play/embed/40136555e8e514e4517d1a81cb0da728/?p=zzUEdnoGad3I-Zu7OFnWVA",
+        "link": "https://rutube.ru/video/private/40136555e8e514e4517d1a81cb0da728/?p=zzUEdnoGad3I-Zu7OFnWVA"
+      },
+      {
+        "type": "embed",
+        "title": "Федосенко Екатерина Владимировна",
+        "description": "Межкультурные стрессоры в профессиональном общении преподавателя русского как иностранного",
+        "src": "https://rutube.ru/play/embed/99a8832b979ab3d9be2008302885074d/?p=g30qml2HjFWYEBuKsgGrnw",
+        "link": "https://rutube.ru/video/private/99a8832b979ab3d9be2008302885074d/?p=g30qml2HjFWYEBuKsgGrnw"
+      }
+    ]
   },
   "11": {
     "photos": [],
