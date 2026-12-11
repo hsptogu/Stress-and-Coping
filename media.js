@@ -165,8 +165,71 @@ window.CONFERENCE_MEDIA = {
       },
       {
         "src": "media/photos/11/conference-day2-18.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-19.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-20.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-21.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-22.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-23.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-24.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-25.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-26.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-27.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-28.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-29.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-30.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-31.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-32.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-33.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-34.webp"
       }
     ],
-    "videos": []
+    "videos": [
+      {
+        "type": "embed",
+        "title": "Успехова Елена Владимировна",
+        "description": "Связь особенностей личности и проактивного совладания в ранней и средней взрослости",
+        "src": "https://rutube.ru/play/embed/e55bf634bdbe5674ae00f5a87b1e13d8/?p=4-S-tJzcJWl70WO5y49y0w",
+        "link": "https://rutube.ru/video/private/e55bf634bdbe5674ae00f5a87b1e13d8/?p=4-S-tJzcJWl70WO5y49y0w"
+      },
+      {
+        "type": "embed",
+        "title": "Васильева Вероника Игоревна",
+        "description": "Возрастные особенности совладающего поведения, личностных диспозиций и когнитивно-временных ориентаций у мужчин и женщин",
+        "src": "https://rutube.ru/play/embed/14e7ba90a12476cda4baba51f098c2cc/?p=FMtL51N2TIJ15qmeAMhC5A",
+        "link": "https://rutube.ru/video/private/14e7ba90a12476cda4baba51f098c2cc/?p=FMtL51N2TIJ15qmeAMhC5A"
+      }
+    ]
   }
 };
