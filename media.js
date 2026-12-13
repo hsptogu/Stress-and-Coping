@@ -229,6 +229,13 @@ window.CONFERENCE_MEDIA = {
         "description": "Возрастные особенности совладающего поведения, личностных диспозиций и когнитивно-временных ориентаций у мужчин и женщин",
         "src": "https://rutube.ru/play/embed/14e7ba90a12476cda4baba51f098c2cc/?p=FMtL51N2TIJ15qmeAMhC5A",
         "link": "https://rutube.ru/video/private/14e7ba90a12476cda4baba51f098c2cc/?p=FMtL51N2TIJ15qmeAMhC5A"
+      },
+      {
+        "type": "embed",
+        "title": "Чуварыгина Екатерина Витальевна",
+        "description": "Профессиональная готовность психолога к работе с переживанием утраты: проблема специальной подготовки",
+        "src": "https://rutube.ru/play/embed/3d7684a471a34a323065acce93c966ce/?p=5A4sGLrn2NIK1bt6aqTrCw",
+        "link": "https://rutube.ru/video/private/3d7684a471a34a323065acce93c966ce/?p=5A4sGLrn2NIK1bt6aqTrCw"
       }
     ]
   }
