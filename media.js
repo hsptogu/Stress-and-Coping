@@ -213,6 +213,66 @@ window.CONFERENCE_MEDIA = {
       },
       {
         "src": "media/photos/11/conference-day2-34.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-35.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-36.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-37.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-38.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-39.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-40.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-41.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-42.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-43.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-44.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-45.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-46.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-47.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-48.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-49.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-50.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-51.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-52.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-53.webp"
+      },
+      {
+        "src": "media/photos/11/conference-day2-54.webp"
       }
     ],
     "videos": [
